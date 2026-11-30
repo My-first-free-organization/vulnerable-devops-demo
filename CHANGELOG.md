@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 149
-- vulnerable-devops-demo: maintenance and dependency updates (2026-11-29 13:04)
+## Sprint 150
+- vulnerable-devops-demo: maintenance and dependency updates (2026-11-30 06:52)
