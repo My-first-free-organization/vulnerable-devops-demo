@@ -1,1 +1,1 @@
-export const HEALTH = { service: 'vulnerable-devops-demo', sprint: 170, ok: true };
+export const HEALTH = { service: 'vulnerable-devops-demo', sprint: 171, ok: true };
